@@ -1,1 +1,1 @@
-# IoT Backend System Project - Version 2.0
+# IoT Backend System Project - Team A
